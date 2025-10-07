@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Water Trapping Visualizer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><h1>Water Trapping Visualizer</h1></header>
+
+  <section class="controls">
+    <label>Heights (comma separated)
+      <input id="heights" value="0,4,0,0,0,6,0,6,4,0" />
+    </label>
+    <button id="render">Render</button>
+    <button id="reset">Reset</button>
+    <div id="total">Total water: 0</div>
+  </section>
+
+  <main id="view">
+    <div id="svgWrap">
+      <svg id="viz" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
